@@ -1,18 +1,16 @@
-```
-# hello! 👋
+
+**hello!** 👋\
 I'm a Minecraft Datapack/Mod Developer!
 
-## Find my works on: 
-- [Modrinth](https://modrinth.com/user/barden)
-- [Curseforge](https://www.curseforge.com/members/flowergardenstudios/projects)
+_Currently working on..._\
+Recreating "Players" using Mannequins.\
+Contributing the AI Pathfinding Project.
 
-## Currently Working On...
-- Recreating "Players" using Mannequins.
-- Contributing the AI Pathfinding Project.
-```
-```
-## Contact me..
 
-email: theofficialbarden@gmail.com / flowergardenstudios@gmail.com
+**Find my works on 📌**\
+[Modrinth](https://modrinth.com/user/barden) & 
+[Curseforge](https://www.curseforge.com/members/flowergardenstudios/projects)
+
+## Contact Me
+email: theofficialbarden@gmail.com / flowergardenstudios@gmail.com\
 discord: @brdebn
-````
